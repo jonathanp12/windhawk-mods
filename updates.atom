@@ -2,12 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://windhawk.net/</id>
     <title>Windhawk Mod Updates</title>
-    <updated>2027-01-02T11:02:58.000Z</updated>
+    <updated>2027-01-02T14:02:57.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://windhawk.net/"/>
     <subtitle>Updates in the official collection of Windhawk mods</subtitle>
     <icon>https://windhawk.net/favicon.ico</icon>
     <rights>Ramen Software</rights>
+    <entry>
+        <title type="html"><![CDATA[New Outlook Patcher 1.0.1]]></title>
+        <id>https://windhawk.net/mods/new-outlook-patcher#0ab1126a8c34b219ab0d63e08f68346e291447e0</id>
+        <link href="https://windhawk.net/mods/new-outlook-patcher"/>
+        <updated>2027-01-02T14:02:57.000Z</updated>
+        <content type="html"><![CDATA[<ul>
+<li>Fixed ads and promotional UI elements not being hidden in secondary or popped-out Outlook windows by adding a <code>NavigationCompleted</code> script injection fallback.</li>
+</ul>
+]]></content>
+        <author>
+            <name>poohpiggy</name>
+            <uri>https://github.com/poohpiggy</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Vision 1.2027.0101]]></title>
         <id>https://windhawk.net/mods/vision#eaf1b5cc2b294ee57dacc2777ebb70422df7a244</id>
@@ -458,118 +472,6 @@ the last Outlook window left, X sends it to the tray too.</li>
         <author>
             <name>lucaandreiqa</name>
             <uri>https://github.com/lucaandreiqa</uri>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recursive Folder Dates 1.0.0]]></title>
-        <id>https://windhawk.net/mods/recursive-folder-dates#998839d83b2cf545a1ed35794433f4d82c84ac44</id>
-        <link href="https://windhawk.net/mods/recursive-folder-dates"/>
-        <updated>2026-12-31T23:04:17.000Z</updated>
-        <content type="html"><![CDATA[<h1>Recursive Folder Dates</h1>
-<p>Show each folder's true latest activity in the <strong>Date modified</strong> column: the
-newest file or subfolder deep inside it, at any level (recursive folder date).
-Display only, nothing is written to disk.</p>
-<p>By default, Windows only updates a folder's <strong>Date modified</strong> when direct
-children are created, deleted, or renamed inside that folder. Editing a file
-two or more levels deep leaves the parent folders showing an older timestamp.</p>
-<p>This mod intercepts directory listings in memory and displays the most recent
-modification date found anywhere inside each folder, <strong>without modifying any
-timestamps on disk</strong>.</p>
-<h2>Supported file managers</h2>
-<p>Out of the box, the mod targets:</p>
-<ul>
-<li><strong>File Explorer</strong> (<code>explorer.exe</code>)</li>
-<li><strong>OneCommander</strong> (<code>OneCommander.exe</code>)</li>
-</ul>
-<p>To enable the mod in additional file managers (for example Total Commander,
-Directory Opus, Files, or Q-Dir):</p>
-<ol>
-<li>Open this mod in Windhawk and switch to the <strong>Advanced</strong> tab.</li>
-<li>Add the program's 64-bit executable name (such as <code>TOTALCMD64.EXE</code>) to the
-<strong>Custom process inclusion list</strong>.</li>
-<li>Click <strong>Save</strong>.</li>
-</ol>
-<p>This mod is built for 64-bit processes only.</p>
-<h2>How dates are computed</h2>
-<h3>Via &quot;Everything&quot; integration (recommended, enabled by default)</h3>
-<p>If <a href="https://www.voidtools.com/">Everything</a> (1.4 or 1.5) is running with
-<strong>Index date modified</strong> and <strong>Fast date modified sort</strong> enabled, the mod
-queries Everything over its local IPC for the single newest item under each
-folder. Within the configured time budget for each directory query, results
-appear immediately on the first view; any remaining folders in very large
-directories are resolved in the background and cached.</p>
-<p>To configure Everything:</p>
-<ol>
-<li>Open <strong>Everything</strong> and go to <strong>Tools &gt; Options &gt; Indexes</strong>.</li>
-<li>Enable <strong>Index date modified</strong> and <strong>Fast date modified sort</strong>.</li>
-<li>Click <strong>OK</strong>.</li>
-</ol>
-<h3>Bounded background scan fallback</h3>
-<p>When Everything is not running or does not return a date for a path, an
-optional background worker performs a bounded recursive scan (limited by depth,
-item count, and time per folder) and stores the result in an in-memory LRU
-cache. Directory listings never block waiting for a disk scan; once cached,
-the updated date appears on the next refresh or view update.</p>
-<h2>Settings</h2>
-<p>Settings are grouped in the mod's Settings tab. Changes apply immediately;
-refresh the folder view if a date does not update at once.</p>
-<h3>Everything integration</h3>
-<ul>
-<li><strong>Use Everything integration:</strong> Query a running Everything instance for
-recursive folder dates. Recommended; leave this on when Everything is
-installed.</li>
-<li><strong>Synchronous IPC budget per listing (ms):</strong> How long one directory query may
-wait for Everything before remaining folders are resolved in the background.
-Set to 0 to always query in the background.</li>
-<li><strong>Per-query IPC timeout (ms):</strong> How long to wait for a single Everything
-reply.</li>
-</ul>
-<h3>Fallback background scan</h3>
-<ul>
-<li><strong>Enable fallback background scan:</strong> Scan folders on a background thread when
-Everything is unavailable or has no indexed date.</li>
-<li><strong>Maximum recursion depth</strong>, <strong>Maximum items per folder</strong>, and <strong>Maximum scan
-time per folder (ms):</strong> Limits for that background scan.</li>
-</ul>
-<h3>Cache</h3>
-<ul>
-<li><strong>Cache TTL (seconds):</strong> How long a computed folder date is treated as fresh.
-After that, the last known date stays visible while a background refresh
-runs.</li>
-<li><strong>Maximum cached folders:</strong> How many folder dates are kept in memory.</li>
-</ul>
-<h3>Scope and exclusions</h3>
-<ul>
-<li><strong>Include network drives and UNC paths:</strong> Off by default.</li>
-<li><strong>Include removable and optical drives:</strong> Off by default.</li>
-<li><strong>Follow symlinks and junctions:</strong> Off by default, to avoid cycles and
-repeated scans of the same folders.</li>
-<li><strong>Excluded folder names:</strong> Folder names skipped when showing or scanning
-recursive dates. Defaults: <code>.git</code>, <code>node_modules</code>, <code>$RECYCLE.BIN</code>,
-<code>System Volume Information</code>.</li>
-</ul>
-<h2>Limitations</h2>
-<ul>
-<li><strong>Display-only:</strong> NTFS folder timestamps on disk are never modified.</li>
-<li><strong>Everything is recommended:</strong> Without Everything, dates come from the
-bounded background scan and may appear after a refresh, and very large trees
-can hit the scan limits.</li>
-<li><strong>Apps that preserve folder timestamps on copy:</strong> In File Explorer, copy and
-move operations are left on the raw NTFS dates when the shell copy engine can
-be identified. Other file managers, including OneCommander, may still read
-the displayed recursive date if they preserve folder modification dates.</li>
-<li><strong>Sync and backup tools:</strong> Sync clients (OneDrive, Google Drive, Dropbox) and
-backup tools are not targeted by default so they continue seeing real NTFS
-timestamps.</li>
-<li><strong>Skipped by default:</strong> Reparse points (symlinks/junctions), network shares,
-removable drives, and common noisy folders (<code>.git</code>, <code>node_modules</code>,
-<code>$RECYCLE.BIN</code>, <code>System Volume Information</code>) are skipped unless enabled in
-settings.</li>
-</ul>
-]]></content>
-        <author>
-            <name>Roberto Gogoni</name>
-            <uri>https://github.com/robertogogoni</uri>
         </author>
     </entry>
 </feed>

@@ -15227,7 +15227,7 @@
         "ratingUsers": 8,
         "reviews": 0,
         "trendingSorting": 2.4360068968715023,
-        "updated": 1797591772000,
+        "updated": 1798898577000,
         "users": 157
       },
       "metadata": {
@@ -15242,7 +15242,7 @@
         ],
         "license": "GPL-3.0",
         "name": "新版 Outlook 去广告与精简",
-        "version": "1.0.0"
+        "version": "1.0.1"
       },
       "metadataEnglish": {
         "description": "Removes ads, promotional sidebar/titlebar items, and tips in New Outlook (olk.exe), and enables F12 DevTools",

@@ -156,7 +156,7 @@
         "ratingBreakdown": [0, 0, 0, 0, 0],
         "ratingUsers": 0,
         "trendingSorting": 0,
-        "updated": 1798809201536,
+        "updated": 1798898902369,
         "users": 0
       },
       "metadata": {
@@ -169,12 +169,12 @@
         ],
         "license": "MIT",
         "name": "Afterglow Wallpaper",
-        "version": "0.13.2"
+        "version": "0.13.3"
       },
       "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/9552",
       "source": {
-        "sha256": "b50354d361d28139f6d37eb69d0fc52da263e66fd70f95e136612056feaeba4d",
-        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/88ae63e434733a26adca89ef47ec2df6fb95e5f8/mods/afterglow-wallpaper.wh.cpp"
+        "sha256": "59a7967cc3bb77fe45370648dce8773293e48e4851583799bc9dbae3d5574ec3",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/f8b1f172077ca2348de90de1a1934d0a58461fe1/mods/afterglow-wallpaper.wh.cpp"
       }
     },
     "alembiq-dice-roll": {
@@ -4780,6 +4780,38 @@
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/c107c829431b05120bdd37f106b2fd9211e2ba87/mods/shellwm-reloaded.wh.cpp"
       }
     },
+    "show-desktop-multi-monitor": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1798898902369,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1798898902369,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "vipkoza (Piotr Kozica)",
+        "compilerOptions": "-lole32 -loleaut32 -lruntimeobject -ldwmapi -luuid",
+        "description": "Adds a \"Show desktop\" button to the end of the native Windows 11 taskbar on secondary monitors",
+        "github": "https://github.com/vipkoza",
+        "include": [
+          "explorer.exe"
+        ],
+        "license": "GPL-3.0",
+        "name": "\"Show desktop\" on multiple monitors",
+        "version": "1.5.0"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/9598",
+      "source": {
+        "sha256": "128c19ad3a0c2e7f7203fcfe3726f1cb5a613abc8ad73da5bd2a9157254c2fca",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/0ade089d65017c2e0f8ffdfd7a697a75551bee1e/mods/show-desktop-multi-monitor.wh.cpp"
+      }
+    },
     "sonar-manager": {
       "details": {
         "defaultSorting": 9,
@@ -6294,6 +6326,39 @@
       "source": {
         "sha256": "bd62f8dce52d0bfbe9313236713e60be00f3be1c636aec79bbfc803736404bfd",
         "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/ec10d04f93eba81d3a46890d9a1cf447f0966656/mods/wifi-ethernet.wh.cpp"
+      }
+    },
+    "win10-taskbar-size": {
+      "details": {
+        "defaultSorting": 0,
+        "published": 1798898902369,
+        "rating": 0,
+        "ratingBreakdown": [0, 0, 0, 0, 0],
+        "ratingUsers": 0,
+        "trendingSorting": 0,
+        "updated": 1798898902369,
+        "users": 0
+      },
+      "metadata": {
+        "architecture": [
+          "x86-64"
+        ],
+        "author": "ruzmarii",
+        "compilerOptions": "-lgdi32 -lcomctl32 -lruntimeobject -lole32 -loleaut32 -luser32",
+        "description": "Adjust the height, icon size and button width of the Windows 10 taskbar.",
+        "github": "https://github.com/ruzmarii",
+        "include": [
+          "explorer.exe",
+          "StartMenuExperienceHost.exe"
+        ],
+        "license": "GPL-3.0-only",
+        "name": "Taskbar height and icon size for Windows 10",
+        "version": "0.19"
+      },
+      "pullRequest": "https://github.com/ramensoftware/windhawk-mods/pull/9611",
+      "source": {
+        "sha256": "d778d161c63aee11a08e8058f31e1cf4bc019e792dc4bebfd2419e8b16cb9761",
+        "url": "https://raw.githubusercontent.com/ramensoftware/windhawk-mods/1cdc0ee8bdce488e06593db5b7a07d8ccca27cd9/mods/win10-taskbar-size.wh.cpp"
       }
     },
     "win10-volume-osd-position-v2": {

@@ -15125,7 +15125,7 @@
         "ratingUsers": 8,
         "reviews": 0,
         "trendingSorting": 2.4360068968715023,
-        "updated": 1797591772000,
+        "updated": 1798898577000,
         "users": 157
       },
       "metadata": {
@@ -15140,7 +15140,7 @@
         ],
         "license": "GPL-3.0",
         "name": "New Outlook Patcher",
-        "version": "1.0.0"
+        "version": "1.0.1"
       }
     },
     "nilesoft-shell-animator": {
